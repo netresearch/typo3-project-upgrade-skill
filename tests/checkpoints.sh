@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # Runs every `type: command` checkpoint in
 # skills/typo3-project-upgrade/checkpoints.yaml against fixture projects and

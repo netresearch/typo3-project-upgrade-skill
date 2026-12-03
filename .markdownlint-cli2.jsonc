@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// SPDX-FileCopyrightText: Netresearch DTT GmbH
+// SPDX-FileCopyrightText: Lufox Digital GmbH
 //
 // The rules the skill-repo-skill validate.yml reusable writes when a
 // repository has no markdownlint configuration, so the pre-commit hook and
