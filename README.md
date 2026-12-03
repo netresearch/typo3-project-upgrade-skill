@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # TYPO3 Project Upgrade Skill
 
@@ -23,7 +23,7 @@ This skill covers **project-level** upgrades — the deployed website, its confi
 
 ### Claude Code (marketplace)
 
-Add the [Netresearch marketplace](https://github.com/netresearch/claude-code-marketplace) once, then install the skill:
+Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then install the skill:
 
 ```bash
 /plugin marketplace add netresearch/claude-code-marketplace
@@ -82,7 +82,7 @@ In CI, `tests.yml` (Skill Tests) runs every `tests/**/*.sh` on each pull request
 
 ## Governance and policies
 
-This repository follows the Netresearch organisation policies:
+This repository follows the Lufox organisation policies:
 
 - [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and disputes resolved.
 - [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
@@ -104,4 +104,4 @@ Checks that run on pull requests in this repository:
 - Code: [MIT](LICENSE-MIT)
 - Content: [CC BY-SA 4.0](LICENSE-CC-BY-SA-4.0)
 
-Copyright (c) 2026 Netresearch DTT GmbH
+Copyright (c) 2026 [Lufox Digital GmbH](https://www.lufox.de/)
