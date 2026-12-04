@@ -7,7 +7,7 @@
 
 **Scope:** deployed instance migration — site config, TypoScript, templates, Docker, DB. For extension code migration, see `typo3-extension-upgrade` skill.
 
-Landing page with the full v14 reference: <https://netresearch.github.io/typo3-conformance-skill/>
+Landing page with the full v14 reference: <https://lufox-digital.github.io/typo3-conformance-skill/>
 
 ---
 
@@ -28,7 +28,7 @@ Landing page with the full v14 reference: <https://netresearch.github.io/typo3-c
 | OS base (Alpine/Debian) | refresh to current security release |
 | nginx/Apache | no v14-specific changes |
 
-If you use Netresearch's `support-typo3-14-t3re` runtime image, rebuild it against the 14.3 release.
+If you use Lufox's `support-typo3-14-t3re` runtime image, rebuild it against the 14.3 release.
 
 ## 2. composer upgrade
 
