@@ -33,7 +33,7 @@ The installable skill contains no program, runs no server and stores no data; it
 - **Assessed project.** Its files are input to the checkpoint commands (`grep`, `find`) and to the language model that answers the `llm_reviews` prompts.
 - **Contributors to this repository.** Changes reach `main` through pull requests, checked by the workflows in `.github/workflows/`. The pre-commit hooks in `.pre-commit-config.yaml` run the same linters locally.
 - **CI.** Workflows run on GitHub-hosted runners with `permissions: {}` at the top level; each job grants the scopes its reusable needs. The two `pull_request_target` callers (`auto-merge-deps.yml`, `labeler.yml`) call reusables that merge or label without checking out pull request code, as their header comments state.
-- **Dependency bot.** Renovate (`renovate.json`, preset `local>netresearch/renovate-config`, `pre-commit` manager enabled) opens pull requests that bump the pinned `rev:` of the pre-commit hooks; `auto-merge-deps.yml` merges dependency pull requests once the required checks pass.
+- **Dependency bot.** Renovate (`renovate.json`, preset `local>lufox-digital/renovate-config`, `pre-commit` manager enabled) opens pull requests that bump the pinned `rev:` of the pre-commit hooks; `auto-merge-deps.yml` merges dependency pull requests once the required checks pass.
 
 ## Threats and countermeasures
 

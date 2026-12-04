@@ -76,8 +76,8 @@ In CI, `tests.yml` (Skill Tests) runs every `tests/**/*.sh` on each pull request
 - **Composer:** `composer.json` requires `netresearch/composer-agent-skill-plugin` (constraint `*`), the Composer plugin that installs packages of type `ai-agent-skill`. No lock file is committed (`.gitignore` excludes `composer.lock`): the package is installed as a dependency of other projects, whose lock files pin it.
 - **Tests:** `tests/checkpoints.sh` needs `bash` and `yq` v4; the CI runner image provides both.
 - **Pre-commit hooks:** each hook repository in `.pre-commit-config.yaml` is pinned by `rev:`.
-- **CI:** the workflows call reusable workflows of `netresearch/skill-repo-skill`, `netresearch/.github` and `netresearch/typo3-ci-workflows` at `@main`; those pin their actions by commit SHA.
-- **Updates:** Renovate (`renovate.json`, preset `local>netresearch/renovate-config`, with the `pre-commit` manager enabled) opens pull requests for new hook revisions; `auto-merge-deps.yml` merges dependency pull requests once the required checks pass. Composer Audit and dependency review check dependency changes on pull requests.
+- **CI:** the workflows call reusable workflows of `lufox-digital/skill-repo-skill`, `lufox-digital/.github` and `lufox-digital/typo3-ci-workflows` at `@main`; those pin their actions by commit SHA.
+- **Updates:** Renovate (`renovate.json`, preset `local>lufox-digital/renovate-config`, with the `pre-commit` manager enabled) opens pull requests for new hook revisions; `auto-merge-deps.yml` merges dependency pull requests once the required checks pass. Composer Audit and dependency review check dependency changes on pull requests.
 - **Selection:** a new dependency is added only when the tooling or the tests need it, from its upstream source (Packagist, the tool's own repository), under a licence the organisation's [findings policy](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings) accepts.
 
 ## Governance and policies
