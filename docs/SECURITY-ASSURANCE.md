@@ -3,14 +3,14 @@
 
 # Security assurance case — typo3-project-upgrade-skill
 
-This document states what a user can expect from this repository in terms of security, and argues why that expectation holds. Every claim names the file or setting that implements it. Reporting a vulnerability: see the [security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md).
+This document states what a user can expect from this repository in terms of security, and argues why that expectation holds. Every claim names the file or setting that implements it. Reporting a vulnerability: see the [security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md).
 
 ## What the repository ships
 
 | Part | Files | Runs where |
 | --- | --- | --- |
 | Skill instructions for an AI agent | `skills/typo3-project-upgrade/SKILL.md`, `skills/typo3-project-upgrade/references/v13-to-v14-project-upgrade.md` | Read by the agent as instructions; not executed. The agent may run the shell and SQL commands they describe in the TYPO3 project it works on. |
-| Assessment checkpoints | `skills/typo3-project-upgrade/checkpoints.yaml` | Read by an assessment runner, such as `run-checkpoints.sh` of [automated-assessment-skill](https://github.com/netresearch/automated-assessment-skill), which executes the `type: command` entries with `bash` in the root of the assessed project. The `llm_reviews` entries are prompts for a language-model reviewer; `run-checkpoints.sh` skips them. |
+| Assessment checkpoints | `skills/typo3-project-upgrade/checkpoints.yaml` | Read by an assessment runner, such as `run-checkpoints.sh` of [automated-assessment-skill](https://github.com/lufox-digital/automated-assessment-skill), which executes the `type: command` entries with `bash` in the root of the assessed project. The `llm_reviews` entries are prompts for a language-model reviewer; `run-checkpoints.sh` skips them. |
 | Behavioural evals | `skills/typo3-project-upgrade/evals/evals.json` | Prompts and assertions for eval tooling; CI checks their structure only. |
 | Package metadata | `composer.json`, `plugin.json`, `.claude-plugin/plugin.json` | Read by Composer and by Claude Code when the skill is installed. |
 | Repository tooling | `.github/workflows/*.yml`, `tests/checkpoints.sh`, `.pre-commit-config.yaml` | In this repository's CI and on contributors' machines. |
